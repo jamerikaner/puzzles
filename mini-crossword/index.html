@@ -612,13 +612,30 @@ function moveInEntry(delta) {
   dir = e.dir;
 }
 
+function nextOpenEntry(from) {
+  var i = P.order.indexOf(from);
+  for (var k = 1; k < P.order.length; k++) {
+    var en = P.order[(i + k) % P.order.length];
+    if (!entryDone(en)) return en;
+  }
+  return null;
+}
+
 function typeLetter(ch) {
   if (solvedNow) return;
+  var e = curEntry();
+  var wasEmpty = !letters[sel.r][sel.c];
+  var emptyBefore = e.cells.filter(function (c) { return !letters[c[0]][c[1]]; }).length;
   letters[sel.r][sel.c] = ch;
   flagged[sel.r][sel.c] = false;
   revealed[sel.r][sel.c] = false;
   moveInEntry(1);
   saveState();
+  // The letter that finished this word: move on to the next clue that still has empty squares.
+  if (wasEmpty && emptyBefore === 1 && !isSolved()) {
+    var next = nextOpenEntry(e);
+    if (next) { jumpTo(next); return; }
+  }
   render();
 }
 function del() {
