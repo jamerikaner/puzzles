@@ -1,0 +1,23 @@
+{
+  "name": "Mini Crossword",
+  "short_name": "Mini Crossword",
+  "description": "Mini Crossword - a puzzle game",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0a1a",
+  "theme_color": "#0b0a1a",
+  "icons": [
+    {
+      "src": "../icons/mini-crossword-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "../icons/mini-crossword-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
