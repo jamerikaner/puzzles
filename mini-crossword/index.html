@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mini Crossword</title>
+<title>Amerikaner Across</title>
 <meta name="claude:search" content="A small crossword puzzle game with grids of different shapes. Tap a square, read the across or down clue, and type letters with the on-screen keyboard. Includes check, an alternate-clue hint, reset, and a puzzle list to jump to any puzzle. Plays like the NYT Mini.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0a1a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="../icons/mini-crossword-180.png">
-<meta name="apple-mobile-web-app-title" content="Mini Crossword">
+<meta name="apple-mobile-web-app-title" content="Amerikaner">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -203,7 +203,7 @@ h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 4
 <body>
 <div class="app" id="app">
   <header>
-    <h1>Mini Crossword</h1>
+    <h1>Amerikaner Across</h1>
     <button class="puzno" id="puzno" aria-haspopup="dialog"></button>
   </header>
   <div class="sr" id="live" role="status" aria-live="polite"></div>
@@ -227,9 +227,9 @@ h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 4
     <button class="link" id="nextnav">Next ›</button>
   </div>
 </div>
-<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Choose a puzzle">
+<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Flight log">
   <div class="panel">
-    <div class="phead"><h2>Puzzles</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
+    <div class="phead"><h2>Flight Log</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
     <div class="plist" id="plist"></div>
     <p class="pnote">Plays with no signal once this page has loaded. Progress saves on this device.</p>
   </div>
@@ -246,7 +246,151 @@ h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 4
   Bad puzzles are skipped and logged in the browser console, so one typo cannot break the rest.
 -->
 <script type="application/json" id="puzzle-data">
-[  { "id": "m001", "title": "Breakfast",
+[  { "id": "m006", "title": "Dogs",
+    "grid": ["#TRUTH", "LEASH#", "INDEED", "E#I#R#", "#BOXER"],
+    "across": { "1": "Honest fact", "5": "Strap for walking a pup", "6": "Yes, in fact", "7": "Dog with a flat face and a strong build" },
+    "down": { "1": "Two fives", "2": "Car dial you might tune", "3": "Put into action", "4": "Not here", "5": "Fib" },
+    "acrossAlt": { "1": "The opposite of a fib", "5": "What a dog pulls on during a stroll", "6": "Really and truly", "7": "Fighter in the ring" },
+    "downAlt": { "1": "A perfect score in gymnastics", "2": "Station hopper’s device", "3": "Employ", "4": "In that place", "5": "Recline" } },
+  { "id": "m007", "title": "Food",
+    "grid": ["BURGER", "E##E#U", "LISTEN", "L#E##S", "#TACO#"],
+    "across": { "1": "Patty on a bun", "4": "Pay attention to sounds", "6": "Folded tortilla dish" },
+    "down": { "1": "Metal noisemaker", "2": "Receive", "3": "Jogs", "5": "Ocean" },
+    "acrossAlt": { "1": "Fast-food staple", "4": "Hear carefully", "6": "Tuesday favorite" },
+    "downAlt": { "1": "What a church tower may hold", "2": "Fetch", "3": "Operates", "5": "Salty body of water" } },
+  { "id": "m008", "title": "Marvel",
+    "grid": ["#GROOT", "A#E##R", "L#CITY", "PRO#H#", "HORROR", "ADD#R#"],
+    "across": { "1": "Tree hero who says only three words", "5": "Metropolis or Gotham", "7": "Expert, informally", "9": "Scary movie genre", "10": "Sum up" },
+    "down": { "2": "Vinyl disc", "3": "Give it a go", "4": "First Greek letter", "6": "Hammer-swinging Avenger", "8": "Fishing pole" },
+    "acrossAlt": { "1": "Rocket’s plant pal", "5": "Place with skyscrapers", "7": "Opposite of con", "9": "Great fear", "10": "Tack on" },
+    "downAlt": { "2": "Write down for later", "3": "Attempt", "4": "Top dog in a wolf pack", "6": "God of thunder, in the movies", "8": "Thin metal bar" } },
+  { "id": "m009", "title": "Dance",
+    "grid": ["LATEST", "AGO#I#", "REPORT", "G##N#A", "E#LEAP"],
+    "across": { "1": "Most recent", "5": "In the past", "6": "Official account", "9": "Big jump" },
+    "down": { "1": "Big", "2": "How old you are", "3": "Highest point", "4": "Knight’s title", "7": "Single", "8": "Dance with clicking shoes" },
+    "acrossAlt": { "1": "Newest", "5": "Back in time", "6": "Write-up for class", "9": "A jeté, in ballet" },
+    "downAlt": { "1": "Size above medium", "2": "Era", "3": "Spinning toy", "4": "Polite address for a man", "7": "Number between zero and two", "8": "Faucet" } },
+  { "id": "m010", "title": "Video games",
+    "grid": ["#BOSS#", "P##P#K", "IGNORE", "X#OKAY", "ENTER#", "L##NEW"],
+    "across": { "1": "Big enemy at the end of a level", "5": "Pay no attention to", "8": "All right", "9": "Go in", "10": "Just released" },
+    "down": { "2": "Said out loud", "3": "Single dot on a screen", "4": "Opens a lock", "6": "Word that flips a meaning", "7": "Hard to find" },
+    "acrossAlt": { "1": "The one in charge", "5": "Tune out", "8": "Fine", "9": "Keyboard key you press to submit", "10": "Not used" },
+    "downAlt": { "2": "Not written", "3": "Building block of retro game art", "4": "Black or white piano part", "6": "Opposite of “is”", "7": "Slightly pink, as a steak" } },
+  { "id": "m011", "title": "Space",
+    "grid": ["COME#S", "##ONCE", "SPOT#V", "Y#NICE", "N##RUN", "COMET#"],
+    "across": { "1": "Arrive", "5": "One time only", "6": "See", "7": "Pleasant", "9": "Jog", "10": "Icy visitor with a tail" },
+    "down": { "2": "Earth’s natural satellite", "3": "Whole", "4": "Lucky number in some games", "6": "Match up, as phones do", "8": "Slice" },
+    "acrossAlt": { "1": "Opposite of go", "5": "Formerly", "6": "Small mark", "7": "French city", "9": "Manage, as a business", "10": "Halley’s, for one" },
+    "downAlt": { "2": "What a werewolf howls at", "3": "Complete", "4": "One more than six", "6": "Line up in time", "8": "Director’s call to stop filming" } },
+  { "id": "m012", "title": "Winter",
+    "grid": ["BEHIND", "O#O#E#", "WINTER", "L#O#D#", "#FROST"],
+    "across": { "1": "At the back", "4": "Season of snow", "5": "Ice on a window" },
+    "down": { "1": "Soup holder", "2": "Show respect", "3": "Requires" },
+    "acrossAlt": { "1": "Late", "4": "Time for mittens", "5": "Poet Robert" },
+    "downAlt": { "1": "Cereal dish", "2": "Great privilege", "3": "Necessities" } },
+  { "id": "m013", "title": "Star Wars",
+    "grid": ["REBELS", "EAR##C", "STABLE", "T#V##N", "#FORCE"],
+    "across": { "1": "Alliance fighters in Star Wars", "5": "Organ on the side of your head", "6": "Steady and secure", "7": "Jedi’s mystical power" },
+    "down": { "1": "Take a break", "2": "Have lunch", "3": "Cheer after a great performance", "4": "Place where something happened" },
+    "acrossAlt": { "1": "Those who resist authority", "5": "Corn cob", "6": "Horse’s home", "7": "Push with strength" },
+    "downAlt": { "1": "What’s left over", "2": "Chew and swallow", "3": "Letter B in the phonetic alphabet", "4": "Part of an act in a play" } },
+  { "id": "m014", "title": "Squishy fun",
+    "grid": ["CROSS#", "H##LAP", "ARRIVE", "R##MEN", "MIXED#"],
+    "across": { "1": "Annoyed", "4": "One trip around a track", "6": "Show up", "7": "Adult guys", "8": "Stirred together" },
+    "down": { "1": "Bracelet trinket", "2": "Gooey craft goop", "3": "Rescued", "5": "Writing tool" },
+    "acrossAlt": { "1": "Go over to the other side", "4": "Where a cat sits", "6": "Reach a destination", "7": "Plural of “man”", "8": "Not all the same" },
+    "downAlt": { "1": "Winning personality", "2": "Green stuff in a squeezable tub", "3": "Kept for later", "5": "Pig’s home" } },
+  { "id": "m015", "title": "Animals",
+    "grid": ["#L#LAB", "MORE#U", "#TIGER", "F#NAVY", "EAGLE#", "W#S#R#"],
+    "across": { "2": "Chemistry classroom", "4": "Additional", "6": "Striped jungle cat", "9": "Dark blue", "10": "Bald bird of prey" },
+    "down": { "1": "Parking area", "2": "Allowed by law", "3": "Hide underground", "5": "Phone sounds", "7": "At any time", "8": "Not many" },
+    "acrossAlt": { "2": "Popular retriever", "4": "Opposite of less", "6": "Golfer Woods’s first name", "9": "Sailor’s branch", "10": "Two under par in golf" },
+    "downAlt": { "1": "Many", "2": "Lawyerly", "3": "Put in the ground", "5": "Olympic symbols", "7": "Always", "8": "A handful" } },
+  { "id": "m016", "title": "Movies",
+    "grid": ["#SCENE", "C#I##A", "OWNS#S", "PRETTY", "SAME##", "#PAPER"],
+    "across": { "1": "One part of a film", "5": "Has as property", "8": "Attractive", "9": "Not different", "10": "Gift covering" },
+    "down": { "2": "Movie theater", "3": "Not hard", "4": "Police, informally", "6": "Cover a gift", "7": "Part of a staircase" },
+    "acrossAlt": { "1": "A shot filmed in one place", "5": "Possesses", "8": "Rather, as in “___ good”", "9": "Identical", "10": "Sheet for writing or printing" },
+    "downAlt": { "2": "Film as an art form", "3": "Simple", "4": "Officers on the beat", "6": "Call at the end of filming", "7": "Move on foot" } },
+  { "id": "m017", "title": "Hunger Games",
+    "grid": ["HISTORY", "A#U#F#E", "CAPITOL", "K#E#E#L", "#ARENA#"],
+    "across": { "1": "Class about the past", "5": "Panem’s shiny city of luxury", "6": "Where the Games are fought" },
+    "down": { "1": "Chop roughly", "2": "Excellent", "3": "Many times", "4": "Shout" },
+    "acrossAlt": { "1": "Story of what happened", "5": "Building where lawmakers meet", "6": "Big sports venue" },
+    "downAlt": { "1": "Clever shortcut", "2": "Prefix before hero or market", "3": "Frequently", "4": "Cheerleader’s call" } },
+  { "id": "m018", "title": "Airport",
+    "grid": ["FLIGHT", "U##AIR", "N#PIPE", "#FAN#A", "COP##T", "#GATE#"],
+    "across": { "1": "Trip by plane", "5": "What we breathe", "6": "Plumbing tube", "7": "Spinning cooler", "8": "Police officer", "9": "Where you board" },
+    "down": { "1": "Enjoyable", "2": "Get more of", "3": "Cool", "4": "Candy, say", "6": "Dad", "7": "Low cloud" },
+    "acrossAlt": { "1": "Set of stairs", "5": "Radio broadcast", "6": "Smoker’s tool", "7": "Devoted supporter", "8": "Beat walker", "9": "Entrance in a fence" },
+    "downAlt": { "1": "Good time", "2": "Opposite of lose", "3": "Joint near the pelvis", "4": "Handle with care", "6": "P in the phonetic alphabet", "7": "Mist that can delay planes" } },
+  { "id": "m019", "title": "Sports",
+    "grid": ["SKATE#", "I##O#B", "TATTOO", "E##A#D", "#RELAY"],
+    "across": { "1": "Glide on ice", "4": "Ink art", "5": "Race with batons" },
+    "down": { "1": "Location", "2": "Sum", "3": "Torso" },
+    "acrossAlt": { "1": "Rink wear", "4": "Permanent skin design", "5": "Pass along, as a message" },
+    "downAlt": { "1": "Plot of land for a building", "2": "Entire amount", "3": "Main part" } },
+  { "id": "m020", "title": "Online video",
+    "grid": ["G#SHUT", "RICE#R", "O#RATE", "WOODEN", "L#LEAD", "SOLD##"],
+    "across": { "2": "Close", "5": "Sushi base", "6": "Give stars to", "8": "Made from timber", "9": "Go first", "10": "Not for sale anymore" },
+    "down": { "1": "Low angry sounds from dogs", "2": "Swipe through a feed", "3": "Went toward", "4": "What’s popular right now", "7": "Hot drink" },
+    "acrossAlt": { "2": "Not open", "5": "Grain in a bowl", "6": "Speed or price per unit", "8": "Stiff, like bad acting", "9": "Starring role", "10": "Exchanged for money" },
+    "downAlt": { "1": "Rumbles like an upset stomach", "2": "Ancient rolled document", "3": "On the way to", "4": "General direction", "7": "Afternoon beverage" } },
+  { "id": "m021", "title": "Music",
+    "grid": ["PIANO#", "R##A#S", "INSIDE", "E#OVEN", "S#NEED", "TAG#P#"],
+    "across": { "1": "88-key instrument", "4": "Not outside", "7": "Baker’s heater", "8": "Require", "9": "Game where someone is “it”" },
+    "down": { "1": "Clergy member", "2": "Innocent and trusting", "3": "Mail", "5": "Tune with lyrics", "6": "Far down" },
+    "acrossAlt": { "1": "Quiet, in music", "4": "Indoors", "7": "Place for pizza", "8": "Must have", "9": "Price label" },
+    "downAlt": { "1": "Church leader", "2": "Lacking experience", "3": "Dispatch", "5": "Bird’s call", "6": "Profound" } },
+  { "id": "m022", "title": "Science",
+    "grid": ["CELL##", "L#Y#G#", "ANIMAL", "I#NAME", "MAGNET"],
+    "across": { "1": "Basic unit of life", "4": "Creature", "7": "What you’re called", "8": "Attracts iron" },
+    "down": { "1": "Say is true", "2": "Telling fibs", "3": "Play with rules", "5": "Adult male", "6": "Allow" },
+    "acrossAlt": { "1": "Prisoner’s room", "4": "Living thing that isn’t a plant", "7": "Title for a baby", "8": "Refrigerator-door holder" },
+    "downAlt": { "1": "Stake a right to", "2": "Resting flat", "3": "Match in sports", "5": "Staff, as a booth", "6": "Permit" } },
+  { "id": "m023", "title": "Massachusetts",
+    "grid": ["E##JOB", "D#S##O", "IMAGES", "TALE#T", "OPEN#O", "R#MEAN"],
+    "across": { "2": "Work", "5": "Pictures", "8": "Story", "9": "Not closed", "10": "Unkind" },
+    "down": { "1": "Person who revises writing", "3": "Capital of Massachusetts", "4": "Witch trials city", "6": "Road guide", "7": "Unit of heredity" },
+    "acrossAlt": { "2": "Position at a company", "5": "Photos or drawings", "8": "Yarn", "9": "Begin, as a meeting", "10": "Average, in math" },
+    "downAlt": { "1": "Film cutter", "3": "Home of the Red Sox", "4": "Massachusetts city on the north shore", "6": "Atlas page", "7": "DNA segment" } },
+  { "id": "m024", "title": "Fantasy",
+    "grid": ["CASTLE", "L#T#A#", "O#RING", "SWORD#", "E#NOSE", "SIGN##"],
+    "across": { "1": "Home of a king or queen", "4": "Hobbit’s precious band", "6": "Knight’s weapon", "7": "Part that smells", "8": "Billboard" },
+    "down": { "1": "Shuts", "2": "Powerful", "3": "Touches down", "5": "Metal for pressing clothes" },
+    "acrossAlt": { "1": "Moat’s protectee", "4": "Phone sound", "6": "Blade with a hilt", "7": "Pinocchio’s growing feature", "8": "Put your name on" },
+    "downAlt": { "1": "Ends", "2": "Muscular", "3": "Territories", "5": "Fe on the periodic table" } },
+  { "id": "m025", "title": "Superheroes",
+    "grid": ["##MILK", "BYE#E#", "L#ACTS", "ESTATE", "E##PET", "POWER#"],
+    "across": { "1": "Cereal pourer", "3": "Farewell", "4": "Does things", "7": "Large property", "8": "Dog or cat at home", "9": "Hero’s ability" },
+    "down": { "1": "Steak or ham", "2": "A to Z character", "3": "Censor’s sound", "5": "Superman’s flowing garment", "6": "Ready" },
+    "acrossAlt": { "1": "Cow product", "3": "Free pass in a tournament round", "4": "Parts of a play", "7": "Everything someone owns", "8": "Stroke gently", "9": "Electricity supply" },
+    "downAlt": { "1": "What vegetarians skip", "2": "Mail item", "3": "Short electronic beep", "5": "Headland jutting into the sea", "6": "Place" } },
+  { "id": "m026", "title": "Sci-fi",
+    "grid": ["TWO##A", "#O#S#L", "PORTAL", "U##ARE", "THIRTY"],
+    "across": { "1": "One plus one", "5": "Doorway to another world", "7": "Present plural of “be”", "8": "Number of days in April" },
+    "down": { "2": "Court romantically", "3": "Narrow lane between buildings", "4": "Sun, for one", "5": "Place", "6": "Painting or sculpture" },
+    "acrossAlt": { "1": "A pair", "5": "Gateway in a puzzle game", "7": "Exist, for many", "8": "Three tens" },
+    "downAlt": { "2": "Cheer’s start", "3": "Place for a bowling ball", "4": "Famous actor", "5": "Set down", "6": "Museum display" } },
+  { "id": "m027", "title": "Math",
+    "grid": ["EGG#P#", "#RATIO", "WASHED", "#P#I#D", "THINGS"],
+    "across": { "1": "Omelet ingredient", "5": "Comparison of two numbers", "8": "Cleaned with soap", "9": "Objects" },
+    "down": { "2": "Chart of data", "3": "Fuel at the pump", "4": "Dessert with a crust", "6": "Not thick", "7": "Chances" },
+    "acrossAlt": { "1": "Easter basket item", "5": "Like 3 to 1", "8": "Rinsed", "9": "Stuff" },
+    "downAlt": { "2": "Plot with axes", "3": "State of matter", "4": "Pumpkin dessert at Thanksgiving", "6": "Slim", "7": "Likelihood in a bet" } },
+  { "id": "m028", "title": "History",
+    "grid": ["#REBEL", "U#X##E", "NECK#A", "I#ENDS", "TYPE#T", "S#TEA#"],
+    "across": { "1": "Fight authority", "5": "Giraffe’s long part", "7": "Finishes", "8": "Kind", "9": "What colonists dumped into Boston Harbor" },
+    "down": { "2": "Other than", "3": "Smallest amount", "4": "Parts of a measurement system", "6": "Leg joint" },
+    "acrossAlt": { "1": "Colonist against the crown", "5": "Between head and shoulders", "7": "Last parts", "8": "Use a keyboard", "9": "Brew in a cup" },
+    "downAlt": { "2": "But not", "3": "Opposite of most", "4": "Sections of a school course", "6": "Where you might scrape it falling" } },
+  { "id": "m029", "title": "Books",
+    "grid": ["D#HERO", "OWE##I", "U#IDOL", "BARON#", "T##OLD", "STORY#"],
+    "across": { "2": "Main good guy", "4": "Be in debt", "5": "Admired star", "8": "Noble below an earl", "9": "Not young", "10": "Tale" },
+    "down": { "1": "Hesitations", "2": "Inheritor", "3": "Cooking liquid", "6": "Entrance panel", "7": "Just" },
+    "acrossAlt": { "2": "Brave protagonist", "4": "Have to pay back", "5": "Object of worship", "8": "Powerful tycoon", "9": "Ancient", "10": "Floor of a building" },
+    "downAlt": { "1": "Uncertainties", "2": "Next in line for a throne", "3": "What a car needs changed", "6": "What you knock on", "7": "Sole" } },
+  { "id": "m001", "title": "Breakfast",
     "grid": ["TOAST#", "#V#W#S", "CEREAL", "AREA#O", "R#DRAW"],
     "across": { "1": "Browned bread slice", "5": "Cornflakes or Cheerios, e.g.", "7": "Part of town", "8": "Sketch" },
     "down": { "2": "Finished", "3": "Take an oath", "4": "Not fast", "5": "Vehicle with four wheels", "6": "Color of a stop sign" },
@@ -440,7 +584,7 @@ function start() {
   var first = P.order[0];
   sel = { r: first.cells[0][0], c: first.cells[0][1] };
   dir = first.dir;
-  $("puzno").textContent = "Puzzle " + (idx + 1) + " of " + PUZZLES.length + " \u25BE";
+  $("puzno").textContent = "Leg " + (idx + 1) + " of " + PUZZLES.length + " \u25BE";
   render();
 }
 
@@ -732,7 +876,7 @@ function openPicker() {
     var b = document.createElement("button");
     b.className = "pbtn" + (st === "done" ? " done" : st === "started" ? " started" : "") + (i === idx ? " curp" : "");
     b.textContent = (st === "done" ? "\u2713 " : st === "started" ? "\u2022 " : "") + (i + 1);
-    b.setAttribute("aria-label", "Puzzle " + (i + 1) + (st === "done" ? ", solved" : st === "started" ? ", in progress" : ""));
+    b.setAttribute("aria-label", "Leg " + (i + 1) + (st === "done" ? ", solved" : st === "started" ? ", in progress" : ""));
     b.onclick = function () { idx = i; closePicker(); start(); };
     box.appendChild(b);
   });

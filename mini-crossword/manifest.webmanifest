@@ -1,7 +1,7 @@
 {
-  "name": "Mini Crossword",
-  "short_name": "Mini Crossword",
-  "description": "Mini Crossword - a puzzle game",
+  "name": "Amerikaner Across",
+  "short_name": "Amerikaner",
+  "description": "Amerikaner Across - a puzzle game",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

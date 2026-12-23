@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Five Letters</title>
+<title>Leo’s Letters</title>
 <meta name="claude:search" content="A five-letter word guessing game. You get six tries to find the hidden word. Green means right spot, yellow means wrong spot, gray means not in the word. Includes an on-screen keyboard, free clue hints, and a puzzle list to jump to any puzzle. Plays like Wordle.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0a1a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="../icons/five-letters-180.png">
-<meta name="apple-mobile-web-app-title" content="Five Letters">
+<meta name="apple-mobile-web-app-title" content="Leo’s Letters">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -84,12 +84,12 @@ body::after {
 }
 .app { max-width: 720px; margin: 0 auto; padding: 10px max(14px, env(safe-area-inset-right, 0px)) 10px max(14px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 8px; }
 header { display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid var(--line); padding-bottom: 8px; }
-h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 0; text-transform: uppercase; margin: 0; color: #fff; text-shadow: 2px 2px 0 var(--pink), 4px 4px 0 #000; }
-.puzno { appearance: none; background: none; border: 0; font: inherit; font-family: var(--body); font-size: 20px; color: var(--c2); cursor: pointer; padding: 4px 0 4px 8px; text-transform: uppercase; }
+h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 400; letter-spacing: 0; text-transform: uppercase; margin: 0; color: #fff; text-shadow: 2px 2px 0 var(--pink), 4px 4px 0 #000; }
+.puzno { appearance: none; background: none; border: 0; font: inherit; font-family: var(--body); font-size: clamp(15px, 4.4vw, 20px); color: var(--c2); cursor: pointer; padding: 4px 0 4px 8px; text-transform: uppercase; }
 .puzno:focus-visible, .pbtn:focus-visible, .pclose:focus-visible, .key:focus-visible, .btn:focus-visible, .link:focus-visible { outline: 3px solid var(--c2); outline-offset: 2px; }
 .hint { text-align: center; font-family: var(--body); font-size: 21px; height: 22px; line-height: 22px; margin: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--muted); text-transform: uppercase; }
 .hint.clue { color: var(--near); }
-.board { display: grid; grid-template-rows: repeat(6, 1fr); gap: 5px; width: max(160px, min(100%, 680px, calc((100dvh - 188px - 3 * var(--kh)) * 5 / 6))); margin: 0 auto; }
+.board { display: grid; grid-template-rows: repeat(6, 1fr); gap: 5px; width: max(160px, min(100%, 680px, calc((100dvh - 198px - 3 * var(--kh)) * 5 / 6))); margin: 0 auto; }
 .row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; }
 .cell {
   aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
@@ -188,7 +188,7 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
 <body>
 <div class="app">
   <header>
-    <h1>Five Letters</h1>
+    <h1>Leo’s Letters</h1>
     <button class="puzno" id="puzno" aria-haspopup="dialog"></button>
   </header>
   <p class="hint" id="hint" aria-live="polite"></p>
@@ -207,9 +207,9 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
     <button class="link" id="nextnav">Next ›</button>
   </div>
 </div>
-<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Choose a puzzle">
+<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Flight log">
   <div class="panel">
-    <div class="phead"><h2>Puzzles</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
+    <div class="phead"><h2>Flight Log</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
     <div class="plist" id="plist"></div>
     <p class="pnote">Plays with no signal once this page has loaded. Progress saves on this device.</p>
   </div>
@@ -225,7 +225,31 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
   Bad puzzles are skipped and logged in the browser console, so one typo cannot break the rest.
 -->
 <script type="application/json" id="puzzle-data">
-[
+[  { "id": "w006", "word": "PUPPY", "clues": ["Very young dog", "Fluffy fetch-in-training"] },
+  { "id": "w007", "word": "HOUND", "clues": ["Dog bred to track by scent", "Sherlock’s Baskerville beast"] },
+  { "id": "w008", "word": "MAGIC", "clues": ["What wizards cast", "An illusionist’s art"] },
+  { "id": "w009", "word": "QUEST", "clues": ["A mission in a video game", "A long search for something"] },
+  { "id": "w010", "word": "ROBOT", "clues": ["Wall-E, for one", "Machine that follows programmed steps"] },
+  { "id": "w011", "word": "TREAT", "clues": ["Biscuit for a good dog", "Candy handed out on Halloween"] },
+  { "id": "w012", "word": "STORM", "clues": ["Marvel’s weather-wielding X-Men hero", "Thunder, lightning, and heavy rain"] },
+  { "id": "w013", "word": "SCENE", "clues": ["One part of a movie", "A shot filmed in one place"] },
+  { "id": "w014", "word": "QUIRK", "clues": ["Odd little habit", "Peculiar personality trait"] },
+  { "id": "w015", "word": "LEVEL", "clues": ["Stage in a video game", "Perfectly flat"] },
+  { "id": "w016", "word": "ARENA", "clues": ["Setting of the Hunger Games", "Stadium for sports or concerts"] },
+  { "id": "w017", "word": "DANCE", "clues": ["Ballet, jazz, or hip-hop", "Move to music"] },
+  { "id": "w018", "word": "SWORD", "clues": ["Link’s trusty weapon in Zelda", "Blade with a hilt"] },
+  { "id": "w019", "word": "HEIST", "clues": ["Movie crime pulled off by a clever crew", "Daring robbery planned in detail"] },
+  { "id": "w020", "word": "ORBIT", "clues": ["Path a planet takes around the sun", "Circle the Earth, as a satellite"] },
+  { "id": "w021", "word": "LEASH", "clues": ["Strap for walking a dog", "Keep close control of"] },
+  { "id": "w022", "word": "ALIEN", "clues": ["Visitor from another planet", "E.T., for one"] },
+  { "id": "w023", "word": "SLATE", "clues": ["Film clapperboard", "Gray rock used on roofs"] },
+  { "id": "w024", "word": "SQUAD", "clues": ["Group of heroes working together", "Small team"] },
+  { "id": "w025", "word": "FETCH", "clues": ["Game with a thrown stick", "Go and bring back"] },
+  { "id": "w026", "word": "PIXEL", "clues": ["One tiny dot on a screen", "Building block of retro game art"] },
+  { "id": "w027", "word": "LASER", "clues": ["Star Wars blaster beam", "Focused beam of light"] },
+  { "id": "w028", "word": "BRAVE", "clues": ["Courageous, like Katniss", "Not afraid"] },
+  { "id": "w029", "word": "SPEED", "clues": ["Sonic the Hedgehog’s big talent", "How fast something moves"] },
+  { "id": "w030", "word": "SPACE", "clues": ["The final frontier", "Empty room, or gap between words"] },
   { "id": "w001", "word": "PLANT", "clues": ["It grows from a seed.", "A factory goes by this name too."] },
   { "id": "w002", "word": "BRICK", "clues": ["A baked clay block.", "The third little pig built with these."] },
   { "id": "w003", "word": "SHARK", "clues": ["A fish with a famous fin.", "A great white is one."] },
@@ -390,7 +414,7 @@ function start() {
   guesses = []; cur = ""; over = false; won = false;
   hintLine = ""; hintN = 0; flipRow = -1; flipUntil = 0;
   store("fl2-last", P.id);
-  $("puzno").textContent = "Puzzle " + (idx + 1) + " of " + PUZZLES.length + " \u25BE";
+  $("puzno").textContent = "Leg " + (idx + 1) + " of " + PUZZLES.length + " \u25BE";
   var done = loadDone(P);
   if (done) { guesses = done.guesses; won = done.won; over = true; }
   else {
@@ -469,7 +493,7 @@ function render() {
   $("hintbtn").disabled = over;
   $("kb").style.display = shown ? "none" : "flex";
   if (shown) {
-    $("endmsg").textContent = won ? "Solved in " + guesses.length + " of " + MAXROWS + "." : "The word was " + answer + ".";
+    $("endmsg").textContent = won ? "Nice one, Leo! " + guesses.length + "/" + MAXROWS : "The word was " + answer + ".";
     $("share").textContent = guesses.map(function (g) {
       return evalGuess(g, answer).map(function (x) { return EMOJI[x]; }).join("");
     }).join("\n");
@@ -533,7 +557,7 @@ function openPicker() {
     var b = document.createElement("button");
     b.className = "pbtn" + (st !== "new" ? " " + st : "") + (i === idx ? " curp" : "");
     b.textContent = (st === "won" ? "\u2713 " : st === "lost" ? "\u00D7 " : st === "started" ? "\u2022 " : "") + (i + 1);
-    b.setAttribute("aria-label", "Puzzle " + (i + 1) + (st === "won" ? ", solved" : st === "lost" ? ", missed" : st === "started" ? ", in progress" : ""));
+    b.setAttribute("aria-label", "Leg " + (i + 1) + (st === "won" ? ", solved" : st === "lost" ? ", missed" : st === "started" ? ", in progress" : ""));
     b.onclick = function () { idx = i; closePicker(); start(); };
     box.appendChild(b);
   });
@@ -561,7 +585,7 @@ $("puzno").onclick = openPicker;
 $("pclose").onclick = closePicker;
 $("picker").onclick = function (e) { if (e.target === $("picker")) closePicker(); };
 $("copy").onclick = function () {
-  var txt = "Five Letters, puzzle " + (idx + 1) + ", " + (won ? guesses.length : "X") + "/" + MAXROWS + "\n" + $("share").textContent;
+  var txt = "Leo’s Letters, leg " + (idx + 1) + ", " + (won ? guesses.length : "X") + "/" + MAXROWS + "\n" + $("share").textContent;
   try {
     navigator.clipboard.writeText(txt).then(function () { toast("Copied"); }, function () { toast("Copy blocked"); });
   } catch (e) { toast("Copy blocked"); }

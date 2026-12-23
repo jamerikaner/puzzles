@@ -1,7 +1,7 @@
 {
-  "name": "Five Letters",
-  "short_name": "Five Letters",
-  "description": "Five Letters - a puzzle game",
+  "name": "Leo\u2019s Letters",
+  "short_name": "Leo\u2019s Letters",
+  "description": "Leo\u2019s Letters - a puzzle game",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

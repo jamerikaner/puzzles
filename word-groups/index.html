@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Word Groups</title>
+<title>Maya’s Matchups</title>
 <meta name="claude:search" content="A word grouping puzzle game. Sort 16 words into 4 hidden groups of 4, with 4 mistakes allowed. Colored rows run from easy yellow to hard purple. Plays like the NYT Connections game, with original puzzles.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0a1a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="../icons/word-groups-180.png">
-<meta name="apple-mobile-web-app-title" content="Word Groups">
+<meta name="apple-mobile-web-app-title" content="Maya’s Match">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -84,8 +84,8 @@ body::after {
 }
 .app { max-width: 720px; margin: 0 auto; padding: 10px max(14px, env(safe-area-inset-right, 0px)) 10px max(14px, env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 8px; }
 header { display: flex; align-items: center; justify-content: space-between; border-bottom: 4px solid var(--line); padding-bottom: 8px; }
-h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 0; text-transform: uppercase; margin: 0; color: #fff; text-shadow: 2px 2px 0 var(--pink), 4px 4px 0 #000; }
-.puzno { appearance: none; background: none; border: 0; font-family: var(--body); font-size: 20px; color: var(--c2); cursor: pointer; padding: 4px 0 4px 8px; text-transform: uppercase; }
+h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 400; letter-spacing: 0; text-transform: uppercase; margin: 0; color: #fff; text-shadow: 2px 2px 0 var(--pink), 4px 4px 0 #000; }
+.puzno { appearance: none; background: none; border: 0; font-family: var(--body); font-size: clamp(15px, 4.4vw, 20px); color: var(--c2); cursor: pointer; padding: 4px 0 4px 8px; text-transform: uppercase; }
 .puzno:focus-visible, .pbtn:focus-visible, .pclose:focus-visible, .tile:focus-visible, .btn:focus-visible, .link:focus-visible { outline: 3px solid var(--c2); outline-offset: 2px; }
 .hint { text-align: center; font-family: var(--body); font-size: 21px; height: 22px; line-height: 22px; margin: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; color: var(--muted); text-transform: uppercase; }
 .hint.clue { color: var(--c0); }
@@ -189,7 +189,7 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
 <body>
 <div class="app">
   <header>
-    <h1>Word Groups</h1>
+    <h1>Maya’s Matchups</h1>
     <button class="puzno" id="puzno" aria-haspopup="dialog"></button>
   </header>
   <p class="hint" id="hint" aria-live="polite"></p>
@@ -219,9 +219,9 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
     </div>
   </div>
 </div>
-<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Choose a puzzle">
+<div class="picker" id="picker" role="dialog" aria-modal="true" aria-label="Flight log">
   <div class="panel">
-    <div class="phead"><h2>Puzzles</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
+    <div class="phead"><h2>Flight Log</h2><span id="psum"></span><button class="pclose" id="pclose">Close</button></div>
     <div class="plist" id="plist"></div>
     <p class="pnote">Plays with no signal once this page has loaded. Progress saves on this device.</p>
   </div>
@@ -236,7 +236,131 @@ h1 { font-family: var(--px); font-size: 15px; font-weight: 400; letter-spacing: 
   Bad puzzles are skipped and logged in the browser console, so one typo cannot break the rest.
 -->
 <script type="application/json" id="puzzle-data">
-[
+[  { "id": "g006", "groups": [
+    ["Popular breeds", "CORGI", "PUG", "LABRADOR", "DALMATIAN"],
+    ["Dog commands", "SIT", "STAY", "HEEL", "SPEAK"],
+    ["Dog gear", "LEASH", "COLLAR", "HARNESS", "TAG"],
+    ["Cartoon dogs", "SNOOPY", "SCOOBY", "PLUTO", "GROMIT"] ] },
+  { "id": "g007", "groups": [
+    ["Breakfast foods", "PANCAKE", "WAFFLE", "OMELET", "CEREAL"],
+    ["Sandwich fillings", "HAM", "TURKEY", "LETTUCE", "TOMATO"],
+    ["Pasta", "PENNE", "ZITI", "ORZO", "FUSILLI"],
+    ["Cheeses", "BRIE", "GOUDA", "SWISS", "CHEDDAR"] ] },
+  { "id": "g008", "groups": [
+    ["Avengers", "THOR", "HULK", "HAWKEYE", "VISION"],
+    ["Guardians of the Galaxy", "GROOT", "ROCKET", "GAMORA", "DRAX"],
+    ["Spider-Man villains", "GOBLIN", "VENOM", "ELECTRO", "VULTURE"],
+    ["Infinity Stones", "MIND", "SPACE", "TIME", "SOUL"] ] },
+  { "id": "g010", "groups": [
+    ["Animal babies", "CUB", "KIT", "FOAL", "CALF"],
+    ["Animal homes", "DEN", "NEST", "HIVE", "BURROW"],
+    ["Groups of animals", "PRIDE", "FLOCK", "SCHOOL", "HERD"],
+    ["Birds", "ROBIN", "EAGLE", "OWL", "WREN"] ] },
+  { "id": "g009", "groups": [
+    ["Mario characters", "LUIGI", "PEACH", "TOAD", "BOWSER"],
+    ["Pokémon", "PIKACHU", "EEVEE", "SNORLAX", "CHARIZARD"],
+    ["Minecraft mobs", "CREEPER", "ZOMBIE", "SKELETON", "ENDERMAN"],
+    ["Legend of Zelda", "LINK", "GANON", "NAVI", "HYRULE"] ] },
+  { "id": "g011", "groups": [
+    ["Santa’s reindeer", "DASHER", "PRANCER", "VIXEN", "RUDOLPH"],
+    ["Holiday treats", "COOKIE", "EGGNOG", "FUDGE", "COCOA"],
+    ["Gift wrapping", "RIBBON", "BOX", "TAPE", "PAPER"],
+    ["Winter weather", "FROST", "SLEET", "FLURRY", "BLIZZARD"] ] },
+  { "id": "g012", "groups": [
+    ["Dog sounds", "BARK", "HOWL", "WHINE", "GROWL"],
+    ["Famous movie dogs", "BEETHOVEN", "TOTO", "LASSIE", "HOOCH"],
+    ["Parts of a dog", "SNOUT", "PAW", "TAIL", "MUZZLE"],
+    ["___ dog", "HOT", "WATCH", "TOP", "UNDER"] ] },
+  { "id": "g014", "groups": [
+    ["YouTube buttons", "LIKE", "SUBSCRIBE", "SHARE", "COMMENT"],
+    ["Video types", "VLOG", "TUTORIAL", "UNBOXING", "REACTION"],
+    ["Filming gear", "TRIPOD", "LENS", "MICROPHONE", "RINGLIGHT"],
+    ["Go viral", "MEME", "TREND", "CHALLENGE", "REMIX"] ] },
+  { "id": "g015", "groups": [
+    ["School supplies", "BINDER", "MARKER", "FOLDER", "ERASER"],
+    ["Hair accessories", "SCRUNCHIE", "HEADBAND", "CLIP", "BARRETTE"],
+    ["Craft supplies", "BEADS", "GLITTER", "YARN", "STICKERS"],
+    ["Fidget toys", "SPINNER", "SQUISHY", "SLIME", "PUTTY"] ] },
+  { "id": "g013", "groups": [
+    ["Ballet terms", "PLIE", "JETE", "PIROUETTE", "ARABESQUE"],
+    ["Dance styles", "JAZZ", "TAP", "HIPHOP", "SALSA"],
+    ["Dance shoes", "POINTE", "CLOGS", "SLIPPERS", "SNEAKERS"],
+    ["Dance moves", "FLOSS", "DAB", "TWIST", "MOONWALK"] ] },
+  { "id": "g017", "groups": [
+    ["Jedi", "YODA", "REY", "MACE", "OBIWAN"],
+    ["Rebels", "LEIA", "HAN", "LANDO", "CHEWIE"],
+    ["Sith", "VADER", "MAUL", "SIDIOUS", "DOOKU"],
+    ["Star Wars planets", "HOTH", "ENDOR", "NABOO", "TATOOINE"] ] },
+  { "id": "g016", "groups": [
+    ["Heroes", "KATNISS", "PEETA", "GALE", "PRIM"],
+    ["Capitol", "EFFIE", "CINNA", "CAESAR", "SNOW"],
+    ["Weapons", "BOW", "ARROW", "KNIFE", "SPEAR"],
+    ["Districts’ industries", "COAL", "GRAIN", "LUMBER", "FISH"] ] },
+  { "id": "g018", "groups": [
+    ["Game consoles", "SWITCH", "XBOX", "WII", "PLAYSTATION"],
+    ["Mario Kart items", "BANANA", "SHELL", "STAR", "MUSHROOM"],
+    ["Arcade words", "JOYSTICK", "TOKEN", "PIXEL", "CABINET"],
+    ["Minecraft blocks", "DIRT", "OBSIDIAN", "BEDROCK", "SAND"] ] },
+  { "id": "g019", "groups": [
+    ["States of matter", "SOLID", "LIQUID", "GAS", "PLASMA"],
+    ["In the solar system", "SUN", "MOON", "COMET", "ASTEROID"],
+    ["Clouds", "CIRRUS", "CUMULUS", "STRATUS", "NIMBUS"],
+    ["Parts of a cell", "NUCLEUS", "MEMBRANE", "VACUOLE", "RIBOSOME"] ] },
+  { "id": "g022", "groups": [
+    ["Airport words", "GATE", "RUNWAY", "TERMINAL", "HANGAR"],
+    ["Parts of a plane", "WING", "COCKPIT", "TAIL", "ENGINE"],
+    ["Los Angeles places", "HOLLYWOOD", "MALIBU", "VENICE", "PASADENA"],
+    ["Boston area", "FENWAY", "HARVARD", "CAMBRIDGE", "BROOKLINE"] ] },
+  { "id": "g021", "groups": [
+    ["Instruments", "VIOLIN", "TRUMPET", "CLARINET", "FLUTE"],
+    ["Orchestra sections", "BRASS", "STRINGS", "WOODWINDS", "PERCUSSION"],
+    ["Music terms", "TEMPO", "CHORD", "MELODY", "RHYTHM"],
+    ["Taylor Swift albums", "FEARLESS", "FOLKLORE", "LOVER", "MIDNIGHTS"] ] },
+  { "id": "g023", "groups": [
+    ["Crew jobs", "DIRECTOR", "PRODUCER", "EDITOR", "GAFFER"],
+    ["Camera moves", "PAN", "TILT", "ZOOM", "DOLLY"],
+    ["Calls on set", "ACTION", "CUT", "WRAP", "ROLLING"],
+    ["Famous directors", "SPIELBERG", "NOLAN", "LUCAS", "SCORSESE"] ] },
+  { "id": "g024", "groups": [
+    ["Hogwarts houses", "GRYFFINDOR", "SLYTHERIN", "HUFFLEPUFF", "RAVENCLAW"],
+    ["Fantasy creatures", "ELF", "DWARF", "TROLL", "OGRE"],
+    ["Famous dragons", "SMAUG", "TOOTHLESS", "MUSHU", "ELLIOTT"],
+    ["Lord of the Rings", "FRODO", "GOLLUM", "ARAGORN", "LEGOLAS"] ] },
+  { "id": "g025", "groups": [
+    ["Famous robots", "WALLE", "BAYMAX", "OPTIMUS", "TERMINATOR"],
+    ["Star Trek crew", "KIRK", "SPOCK", "PICARD", "DATA"],
+    ["Space words", "ORBIT", "COMET", "NEBULA", "GALAXY"],
+    ["Sci-fi movies", "AVATAR", "DUNE", "MATRIX", "GRAVITY"] ] },
+  { "id": "g020", "groups": [
+    ["Boston teams", "CELTICS", "BRUINS", "PATRIOTS", "REDSOX"],
+    ["Massachusetts cities", "SALEM", "LOWELL", "QUINCY", "WORCESTER"],
+    ["Revolutionary figures", "REVERE", "HANCOCK", "ADAMS", "WARREN"],
+    ["Cape Cod and Islands", "NANTUCKET", "HYANNIS", "PROVINCETOWN", "FALMOUTH"] ] },
+  { "id": "g026", "groups": [
+    ["Types of angles", "ACUTE", "OBTUSE", "RIGHT", "STRAIGHT"],
+    ["Averages", "MEAN", "MEDIAN", "MODE", "RANGE"],
+    ["Kinds of numbers", "PRIME", "EVEN", "ODD", "SQUARE"],
+    ["Results of math", "SUM", "PRODUCT", "QUOTIENT", "DIFFERENCE"] ] },
+  { "id": "g027", "groups": [
+    ["Parts of speech", "NOUN", "VERB", "ADJECTIVE", "ADVERB"],
+    ["Story elements", "PLOT", "SETTING", "THEME", "CHARACTER"],
+    ["Punctuation", "COMMA", "COLON", "PERIOD", "APOSTROPHE"],
+    ["Figures of speech", "SIMILE", "METAPHOR", "IRONY", "HYPERBOLE"] ] },
+  { "id": "g028", "groups": [
+    ["Batman villains", "JOKER", "RIDDLER", "PENGUIN", "BANE"],
+    ["Justice League", "SUPERMAN", "FLASH", "AQUAMAN", "CYBORG"],
+    ["Pixar movies", "COCO", "CARS", "BRAVE", "ONWARD"],
+    ["Secret identities", "BRUCE", "CLARK", "DIANA", "TONY"] ] },
+  { "id": "g029", "groups": [
+    ["Breads", "PITA", "RYE", "NAAN", "SOURDOUGH"],
+    ["___cake", "PAN", "CUP", "CHEESE", "FRUIT"],
+    ["Sound like numbers", "WON", "TOO", "FOR", "ATE"],
+    ["Hidden body parts", "HANDLE", "CHINA", "EARTH", "SHINY"] ] },
+  { "id": "g030", "groups": [
+    ["Fruits", "APPLE", "PEAR", "PLUM", "LIME"],
+    ["___fish", "GOLD", "STAR", "SWORD", "JELLY"],
+    ["Rhymes with CAKE", "LAKE", "SNAKE", "BAKE", "STEAK"],
+    ["Silent letters", "KNIFE", "WRITE", "GNOME", "LAMB"] ] },
   { "id": "g001", "groups": [
     ["Things with keys", "PIANO", "MAP", "LOCK", "KEYBOARD"],
     ["Pizza toppings", "OLIVE", "ONION", "PEPPER", "SAUSAGE"],
@@ -378,7 +502,7 @@ function start() {
   shuffleArr(items);
   sel = []; solved = []; misses = 0; guesses = []; over = false; hintG = -1; revealing = false;
   store("wg2-last", P.id);
-  $("puzno").textContent = "Puzzle " + (puzIdx + 1) + " of " + PUZZLES.length + " \u25BE";
+  $("puzno").textContent = "Leg " + (puzIdx + 1) + " of " + PUZZLES.length + " \u25BE";
   $("end").classList.remove("show");
   $("btns").style.display = "flex";
   $("mist").style.display = "flex";
@@ -555,7 +679,7 @@ function loseReveal(tok) {
 
 function shareText() {
   var lines = guesses.map(function (g) { return g.row.map(function (x) { return EMOJI[x]; }).join(""); });
-  return "Word Groups, puzzle " + (puzIdx + 1) + "\n" + lines.join("\n");
+  return "Maya’s Matchups, leg " + (puzIdx + 1) + "\n" + lines.join("\n");
 }
 
 function finish(won, skip) {
@@ -564,7 +688,7 @@ function finish(won, skip) {
   render();
   $("btns").style.display = "none";
   $("mist").style.display = "none";
-  $("endmsg").textContent = won ? (misses === 0 ? "Perfect." : "Solved.") : "Next time.";
+  $("endmsg").textContent = won ? (misses === 0 ? "Maya, perfect!" : "Nice one, Maya!") : "Next time, Maya!";
   $("share").textContent = guesses.map(function (g) { return g.row.map(function (x) { return EMOJI[x]; }).join(""); }).join("\n");
   $("end").classList.add("show");
   say(won ? "Puzzle solved." : "Out of mistakes. The groups are revealed.");
@@ -586,7 +710,7 @@ function openPicker() {
     var b = document.createElement("button");
     b.className = "pbtn" + (st !== "new" ? " " + st : "") + (i === puzIdx ? " curp" : "");
     b.textContent = (st === "won" ? "\u2713 " : st === "lost" ? "\u00D7 " : st === "started" ? "\u2022 " : "") + (i + 1);
-    b.setAttribute("aria-label", "Puzzle " + (i + 1) + (st === "won" ? ", solved" : st === "lost" ? ", missed" : st === "started" ? ", in progress" : ""));
+    b.setAttribute("aria-label", "Leg " + (i + 1) + (st === "won" ? ", solved" : st === "lost" ? ", missed" : st === "started" ? ", in progress" : ""));
     b.onclick = function () { puzIdx = i; closePicker(); start(); };
     box.appendChild(b);
   });
