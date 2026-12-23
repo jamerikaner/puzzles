@@ -1,5 +1,5 @@
 // Offline support. Everything the games need is listed below and saved on the device the first time the site opens.
-const CACHE = "puzzles-202612231825";
+const CACHE = "puzzles-202612231934";
 const ASSETS = [
   "./",
   "./index.html",
