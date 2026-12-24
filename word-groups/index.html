@@ -96,8 +96,8 @@ h1 { font-family: var(--px); font-size: clamp(11px, 3.6vw, 15px); font-weight: 4
   display: flex; flex-direction: column; justify-content: center;
   padding: 0 8px; text-align: center; color: var(--cink);
   box-shadow: inset 4px 4px 0 rgba(255,255,255,.4), inset -4px -4px 0 rgba(0,0,0,.3), 0 3px 0 #000;
-  animation: pop .35s steps(4);
 }
+.solved.pop { animation: pop .35s steps(4); }
 .solved .name, .solved .words { white-space: nowrap; overflow: hidden; }
 .solved .name { font-family: var(--px); font-size: clamp(10px, calc(var(--th) * 0.14), 20px); line-height: 1.3; text-transform: uppercase; }
 .solved .words { font-family: var(--body); font-size: clamp(21px, calc(var(--th) * 0.3), 40px); line-height: 1; margin-top: 4px; text-transform: uppercase; }
@@ -243,206 +243,206 @@ header { flex-wrap: wrap; row-gap: 4px; }
   Bad puzzles are skipped and logged in the browser console, so one typo cannot break the rest.
 -->
 <script type="application/json" id="puzzle-data">
-[  { "id": "g006", "groups": [
-    ["Popular breeds", "CORGI", "PUG", "LABRADOR", "DALMATIAN"],
-    ["Dog commands", "SIT", "STAY", "HEEL", "SPEAK"],
-    ["Dog gear", "LEASH", "COLLAR", "HARNESS", "TAG"],
-    ["Cartoon dogs", "SNOOPY", "SCOOBY", "PLUTO", "GROMIT"] ] },
-  { "id": "g007", "groups": [
-    ["Breakfast foods", "PANCAKE", "WAFFLE", "OMELET", "CEREAL"],
-    ["Sandwich fillings", "HAM", "TURKEY", "LETTUCE", "TOMATO"],
-    ["Pasta", "PENNE", "ZITI", "ORZO", "FUSILLI"],
-    ["Cheeses", "BRIE", "GOUDA", "SWISS", "CHEDDAR"] ] },
-  { "id": "g031", "groups": [
-    ["Cold-weather gear", "MITTENS", "SCARF", "PARKA", "BEANIE"],
-    ["___ shot", "HOT", "MOON", "RIM", "SNAP"],
+[  { "id": "g041", "groups": [
+    ["Breeds named for places", "LABRADOR", "ROTTWEILER", "POMERANIAN", "DALMATIAN"],
+    ["Movie dogs", "BEETHOVEN", "HOOCH", "MARLEY", "TOTO"],
+    ["___dog", "HOT", "CORN", "PRAIRIE", "SEA"],
+    ["Storm words", "BOLT", "THUNDER", "GUST", "DOWNPOUR"] ] },
+  { "id": "g047", "groups": [
+    ["Dog sounds", "HOWL", "WHINE", "GROWL", "YELP"],
+    ["Slang for dog", "POOCH", "MUTT", "PUP", "CANINE"],
+    ["___house", "DOG", "TREE", "LIGHT", "GREEN"],
+    ["On a tree", "BARK", "BRANCH", "ROOT", "LEAF"] ] },
+  { "id": "g045", "groups": [
+    ["Pokemon types", "GRASS", "PSYCHIC", "DRAGON", "ELECTRIC"],
+    ["Zelda temples", "FOREST", "FIRE", "WATER", "SHADOW"],
+    ["Minecraft", "REDSTONE", "NETHER", "CREEPER", "ELYTRA"],
+    ["Mario Kart items", "BANANA", "SHELL", "MUSHROOM", "LIGHTNING"] ] },
+  { "id": "g042", "groups": [
+    ["Have holes", "BAGEL", "DONUT", "SPONGE", "SWISS"],
+    ["Cheeses", "BRIE", "GOUDA", "CHEDDAR", "FETA"],
+    ["___cake", "PAN", "CUP", "SHORT", "CHEESE"],
+    ["Things you flip", "PANCAKE", "BURGER", "OMELET", "COIN"] ] },
+  { "id": "g064", "groups": [
+    ["Breads", "CIABATTA", "BRIOCHE", "FOCACCIA", "BAGUETTE"],
+    ["Hidden colors", "STEALTH", "TANGLE", "REDEEM", "LIMERICK"],
+    ["Hidden body parts", "ARMOR", "LEGEND", "CHEEKY", "HEARTH"],
+    ["Fruit sounds like another word", "PEAR", "PLUM", "BERRY", "CURRANT"] ] },
+  { "id": "g049", "groups": [
+    ["Fidgets", "SPINNER", "POPIT", "SQUISHY", "CUBE"],
+    ["Craft supplies", "GLITTER", "YARN", "BEADS", "STICKERS"],
+    ["Hair accessories", "SCRUNCHIE", "BARRETTE", "HEADBAND", "CLAW"],
+    ["___ clip", "PAPER", "BINDER", "HAIR", "VIDEO"] ] },
+  { "id": "g048", "groups": [
+    ["Video call apps", "ZOOM", "TEAMS", "MEET", "FACETIME"],
+    ["Editing transitions", "CUT", "FADE", "DISSOLVE", "WIPE"],
+    ["Camera moves", "PAN", "TILT", "DOLLY", "TRACK"],
+    ["YouTube terms", "SHORTS", "VLOG", "THUMBNAIL", "ALGORITHM"] ] },
+  { "id": "g060", "groups": [
+    ["Boston teams", "CELTICS", "BRUINS", "PATRIOTS", "REDSOX"],
+    ["Founders and patriots", "REVERE", "HANCOCK", "ADAMS", "WARREN"],
+    ["Boston foods", "CHOWDER", "CANNOLI", "LOBSTER", "BEANS"],
+    ["Massachusetts colleges", "HARVARD", "TUFTS", "WELLESLEY", "AMHERST"] ] },
+  { "id": "g051", "groups": [
+    ["Star Wars creatures", "WOOKIEE", "EWOK", "JAWA", "GUNGAN"],
+    ["Star Wars places", "HOTH", "ENDOR", "NABOO", "MUSTAFAR"],
+    ["Lightsaber colors", "BLUE", "GREEN", "PURPLE", "RED"],
+    ["Jedi ranks", "PADAWAN", "YOUNGLING", "KNIGHT", "MASTER"] ] },
+  { "id": "g071", "groups": [
+    ["___ shot", "HOT", "MOON", "SNAP", "SLING"],
     ["Brass ___", "BAND", "KNUCKLES", "TACKS", "MONKEY"],
-    ["Hidden animals", "PLANT", "BEARD", "SCOWL", "CRATE"] ] },
-  { "id": "g008", "groups": [
-    ["Avengers", "THOR", "HULK", "HAWKEYE", "VISION"],
-    ["Guardians of the Galaxy", "GROOT", "ROCKET", "GAMORA", "DRAX"],
+    ["Hidden animals", "PLANT", "BEARD", "SCOWL", "CRATE"],
+    ["Add an S to the front", "MILE", "NAIL", "LAP", "WORD"] ] },
+  { "id": "g043", "groups": [
+    ["Real names of heroes", "STARK", "BANNER", "ROGERS", "ROMANOFF"],
     ["Spider-Man villains", "GOBLIN", "VENOM", "ELECTRO", "VULTURE"],
-    ["Infinity Stones", "MIND", "SPACE", "TIME", "SOUL"] ] },
-  { "id": "g010", "groups": [
-    ["Animal babies", "CUB", "KIT", "FOAL", "CALF"],
-    ["Animal homes", "DEN", "NEST", "HIVE", "BURROW"],
-    ["Groups of animals", "PRIDE", "FLOCK", "SCHOOL", "HERD"],
-    ["Birds", "ROBIN", "EAGLE", "OWL", "WREN"] ] },
-  { "id": "g009", "groups": [
-    ["Mario characters", "LUIGI", "PEACH", "TOAD", "BOWSER"],
-    ["Pokémon", "PIKACHU", "EEVEE", "SNORLAX", "CHARIZARD"],
-    ["Minecraft mobs", "CREEPER", "ZOMBIE", "SKELETON", "ENDERMAN"],
-    ["Legend of Zelda", "LINK", "GANON", "NAVI", "HYRULE"] ] },
-  { "id": "g032", "groups": [
-    ["Greek letters", "ALPHA", "GAMMA", "SIGMA", "OMEGA"],
-    ["___board", "SKATE", "CHALK", "DASH", "KEY"],
-    ["Landforms", "MESA", "DELTA", "ISTHMUS", "PLATEAU"],
-    ["Moons of Jupiter", "IO", "EUROPA", "CALLISTO", "GANYMEDE"] ] },
-  { "id": "g011", "groups": [
-    ["Santa’s reindeer", "DASHER", "PRANCER", "VIXEN", "RUDOLPH"],
-    ["Holiday treats", "COOKIE", "EGGNOG", "FUDGE", "COCOA"],
-    ["Gift wrapping", "RIBBON", "BOX", "TAPE", "PAPER"],
-    ["Winter weather", "FROST", "SLEET", "FLURRY", "BLIZZARD"] ] },
-  { "id": "g012", "groups": [
-    ["Dog sounds", "BARK", "HOWL", "WHINE", "GROWL"],
-    ["Famous movie dogs", "BEETHOVEN", "TOTO", "LASSIE", "HOOCH"],
-    ["Parts of a dog", "SNOUT", "PAW", "TAIL", "MUZZLE"],
-    ["___ dog", "HOT", "WATCH", "TOP", "UNDER"] ] },
-  { "id": "g014", "groups": [
-    ["YouTube buttons", "LIKE", "SUBSCRIBE", "SHARE", "COMMENT"],
-    ["Video types", "VLOG", "TUTORIAL", "UNBOXING", "REACTION"],
-    ["Filming gear", "TRIPOD", "LENS", "MICROPHONE", "RINGLIGHT"],
-    ["Go viral", "MEME", "TREND", "CHALLENGE", "REMIX"] ] },
-  { "id": "g033", "groups": [
-    ["Sound words", "BUZZ", "SIZZLE", "THUD", "SPLASH"],
-    ["Fire___", "FLY", "WORKS", "PLACE", "TRUCK"],
-    ["Captain ___", "HOOK", "AMERICA", "PLANET", "UNDERPANTS"],
-    ["Shakespeare plays", "HAMLET", "MACBETH", "OTHELLO", "TEMPEST"] ] },
-  { "id": "g015", "groups": [
-    ["School supplies", "BINDER", "MARKER", "FOLDER", "ERASER"],
-    ["Hair accessories", "SCRUNCHIE", "HEADBAND", "CLIP", "BARRETTE"],
-    ["Craft supplies", "BEADS", "GLITTER", "YARN", "STICKERS"],
-    ["Fidget toys", "SPINNER", "SQUISHY", "SLIME", "PUTTY"] ] },
-  { "id": "g013", "groups": [
-    ["Ballet terms", "PLIE", "JETE", "PIROUETTE", "ARABESQUE"],
-    ["Dance styles", "JAZZ", "TAP", "HIPHOP", "SALSA"],
-    ["Dance shoes", "POINTE", "CLOGS", "SLIPPERS", "SNEAKERS"],
-    ["Dance moves", "FLOSS", "DAB", "TWIST", "MOONWALK"] ] },
-  { "id": "g017", "groups": [
-    ["Jedi", "YODA", "REY", "MACE", "OBIWAN"],
-    ["Rebels", "LEIA", "HAN", "LANDO", "CHEWIE"],
-    ["Sith", "VADER", "MAUL", "SIDIOUS", "DOOKU"],
-    ["Star Wars planets", "HOTH", "ENDOR", "NABOO", "TATOOINE"] ] },
-  { "id": "g034", "groups": [
-    ["Money around the world", "DOLLAR", "EURO", "YEN", "PESO"],
-    ["Water___", "MELON", "FALL", "COLOR", "PROOF"],
-    ["Palindromes", "RADAR", "CIVIC", "NOON", "REFER"],
-    ["Only Roman numeral letters", "MIX", "MILD", "LIVID", "DIM"] ] },
-  { "id": "g016", "groups": [
-    ["Heroes", "KATNISS", "PEETA", "GALE", "PRIM"],
-    ["Capitol", "EFFIE", "CINNA", "CAESAR", "SNOW"],
-    ["Weapons", "BOW", "ARROW", "KNIFE", "SPEAR"],
-    ["Districts’ industries", "COAL", "GRAIN", "LUMBER", "FISH"] ] },
-  { "id": "g018", "groups": [
-    ["Game consoles", "SWITCH", "XBOX", "WII", "PLAYSTATION"],
-    ["Mario Kart items", "BANANA", "SHELL", "STAR", "MUSHROOM"],
-    ["Arcade words", "JOYSTICK", "TOKEN", "PIXEL", "CABINET"],
-    ["Minecraft blocks", "DIRT", "OBSIDIAN", "BEDROCK", "SAND"] ] },
-  { "id": "g019", "groups": [
-    ["States of matter", "SOLID", "LIQUID", "GAS", "PLASMA"],
-    ["In the solar system", "SUN", "MOON", "COMET", "ASTEROID"],
-    ["Clouds", "CIRRUS", "CUMULUS", "STRATUS", "NIMBUS"],
-    ["Parts of a cell", "NUCLEUS", "MEMBRANE", "VACUOLE", "RIBOSOME"] ] },
-  { "id": "g035", "groups": [
-    ["Famous bears", "POOH", "PADDINGTON", "BALOO", "YOGI"],
-    ["Sun___", "FLOWER", "SCREEN", "BURN", "SET"],
-    ["Pop ___", "CORN", "QUIZ", "TART", "ROCKS"],
-    ["___ cream", "ICE", "SOUR", "WHIPPED", "SHAVING"] ] },
-  { "id": "g022", "groups": [
-    ["Airport words", "GATE", "RUNWAY", "TERMINAL", "HANGAR"],
-    ["Parts of a plane", "WING", "COCKPIT", "TAIL", "ENGINE"],
-    ["Los Angeles places", "HOLLYWOOD", "MALIBU", "VENICE", "PASADENA"],
-    ["Boston area", "FENWAY", "HARVARD", "CAMBRIDGE", "BROOKLINE"] ] },
-  { "id": "g021", "groups": [
-    ["Instruments", "VIOLIN", "TRUMPET", "CLARINET", "FLUTE"],
-    ["Orchestra sections", "BRASS", "STRINGS", "WOODWINDS", "PERCUSSION"],
-    ["Music terms", "TEMPO", "CHORD", "MELODY", "RHYTHM"],
-    ["Taylor Swift albums", "FEARLESS", "FOLKLORE", "LOVER", "MIDNIGHTS"] ] },
-  { "id": "g023", "groups": [
-    ["Crew jobs", "DIRECTOR", "PRODUCER", "EDITOR", "GAFFER"],
-    ["Camera moves", "PAN", "TILT", "ZOOM", "DOLLY"],
-    ["Calls on set", "ACTION", "CUT", "WRAP", "ROLLING"],
-    ["Famous directors", "SPIELBERG", "NOLAN", "LUCAS", "SCORSESE"] ] },
-  { "id": "g036", "groups": [
-    ["World capitals", "PARIS", "ROME", "CAIRO", "LIMA"],
-    ["US state capitals", "BOSTON", "DENVER", "AUSTIN", "SALEM"],
+    ["Asgard", "ODIN", "HELA", "HEIMDALL", "SIF"],
+    ["Disney+ Marvel shows", "LOKI", "WANDAVISION", "HAWKEYE", "MOONKNIGHT"] ] },
+  { "id": "g055", "groups": [
+    ["Los Angeles places", "HOLLYWOOD", "MALIBU", "PASADENA", "SANTAMONICA"],
+    ["Boston neighborhoods", "FENWAY", "DORCHESTER", "ROXBURY", "CHARLESTOWN"],
+    ["Italian cities", "VENICE", "ROME", "MILAN", "NAPLES"],
+    ["At the airport", "GATE", "RUNWAY", "HANGAR", "TERMINAL"] ] },
+  { "id": "g076", "groups": [
+    ["US state capitals", "HELENA", "PIERRE", "JUNEAU", "ALBANY"],
+    ["World capitals", "OSLO", "LIMA", "SEOUL", "CAIRO"],
     ["Countries", "CHILE", "INDIA", "ITALY", "EGYPT"],
     ["Hidden countries", "SCUBA", "WOMAN", "PERUSE", "INDIANA"] ] },
-  { "id": "g024", "groups": [
-    ["Hogwarts houses", "GRYFFINDOR", "SLYTHERIN", "HUFFLEPUFF", "RAVENCLAW"],
-    ["Fantasy creatures", "ELF", "DWARF", "TROLL", "OGRE"],
-    ["Famous dragons", "SMAUG", "TOOTHLESS", "MUSHU", "ELLIOTT"],
-    ["Lord of the Rings", "FRODO", "GOLLUM", "ARAGORN", "LEGOLAS"] ] },
-  { "id": "g025", "groups": [
-    ["Famous robots", "WALLE", "BAYMAX", "OPTIMUS", "TERMINATOR"],
-    ["Star Trek crew", "KIRK", "SPOCK", "PICARD", "DATA"],
-    ["Space words", "ORBIT", "COMET", "NEBULA", "GALAXY"],
-    ["Sci-fi movies", "AVATAR", "DUNE", "MATRIX", "GRAVITY"] ] },
-  { "id": "g020", "groups": [
-    ["Boston teams", "CELTICS", "BRUINS", "PATRIOTS", "REDSOX"],
-    ["Massachusetts cities", "SALEM", "LOWELL", "QUINCY", "WORCESTER"],
-    ["Revolutionary figures", "REVERE", "HANCOCK", "ADAMS", "WARREN"],
-    ["Cape Cod and Islands", "NANTUCKET", "HYANNIS", "PROVINCETOWN", "FALMOUTH"] ] },
-  { "id": "g037", "groups": [
-    ["Spices", "CUMIN", "NUTMEG", "PAPRIKA", "CINNAMON"],
-    ["Butter___", "FLY", "SCOTCH", "CUP", "MILK"],
-    ["___berry", "STRAW", "RASP", "BLACK", "GOOSE"],
-    ["Names for a sub sandwich", "HOAGIE", "GRINDER", "HERO", "SUBMARINE"] ] },
-  { "id": "g026", "groups": [
-    ["Types of angles", "ACUTE", "OBTUSE", "RIGHT", "STRAIGHT"],
-    ["Statistics terms", "MEAN", "MEDIAN", "MODE", "RANGE"],
-    ["Kinds of numbers", "PRIME", "EVEN", "ODD", "SQUARE"],
-    ["Results of math", "SUM", "PRODUCT", "QUOTIENT", "DIFFERENCE"] ] },
-  { "id": "g027", "groups": [
-    ["Parts of speech", "NOUN", "VERB", "ADJECTIVE", "ADVERB"],
-    ["Story elements", "PLOT", "SETTING", "THEME", "CHARACTER"],
-    ["Punctuation", "COMMA", "COLON", "PERIOD", "APOSTROPHE"],
-    ["Figures of speech", "SIMILE", "METAPHOR", "IRONY", "HYPERBOLE"] ] },
-  { "id": "g028", "groups": [
-    ["Batman villains", "JOKER", "RIDDLER", "PENGUIN", "BANE"],
-    ["Justice League", "SUPERMAN", "FLASH", "AQUAMAN", "CYBORG"],
-    ["Pixar movies", "COCO", "CARS", "BRAVE", "ONWARD"],
-    ["Secret identities", "BRUCE", "CLARK", "DIANA", "TONY"] ] },
-  { "id": "g038", "groups": [
-    ["Singing voices", "SOPRANO", "ALTO", "TENOR", "BASS"],
-    ["Music styles", "BLUES", "FUNK", "SWING", "METAL"],
+  { "id": "g044", "groups": [
+    ["Baby animals", "JOEY", "CYGNET", "KID", "EAGLET"],
+    ["Group names", "MURDER", "PARLIAMENT", "CRASH", "TOWER"],
+    ["Australian animals", "KOALA", "WOMBAT", "DINGO", "KANGAROO"],
+    ["Animals that are verbs", "DUCK", "BADGER", "WOLF", "PARROT"] ] },
+  { "id": "g050", "groups": [
+    ["Ballet terms", "PLIE", "JETE", "PIROUETTE", "ARABESQUE"],
+    ["Ballroom dances", "WALTZ", "TANGO", "FOXTROT", "RUMBA"],
+    ["Viral dances", "FLOSS", "DAB", "WHIP", "GRIDDY"],
+    ["Dance wear", "LEOTARD", "TUTU", "TIGHTS", "UNITARD"] ] },
+  { "id": "g072", "groups": [
+    ["Landforms", "MESA", "BUTTE", "ISTHMUS", "PLATEAU"],
+    ["Greek letters", "ALPHA", "GAMMA", "SIGMA", "OMEGA"],
+    ["US airlines", "DELTA", "SPIRIT", "JETBLUE", "ALASKA"],
+    ["Moons of Jupiter", "IO", "EUROPA", "CALLISTO", "GANYMEDE"] ] },
+  { "id": "g062", "groups": [
+    ["Kinds of poems", "SONNET", "HAIKU", "LIMERICK", "BALLAD"],
+    ["Parts of a plot", "EXPOSITION", "CLIMAX", "RESOLUTION", "CONFLICT"],
+    ["Punctuation", "COLON", "HYPHEN", "ELLIPSIS", "APOSTROPHE"],
+    ["Move quickly", "DASH", "SPRINT", "BOLT", "HURRY"] ] },
+  { "id": "g057", "groups": [
+    ["Odd crew jobs", "GAFFER", "GRIP", "FOLEY", "WRANGLER"],
+    ["Film directors", "NOLAN", "SPIELBERG", "SCORSESE", "TARANTINO"],
+    ["Called out on set", "ACTION", "CUT", "WRAP", "SLATE"],
+    ["Editing software", "PREMIERE", "RESOLVE", "AVID", "IMOVIE"] ] },
+  { "id": "g046", "groups": [
+    ["Santa's reindeer", "DASHER", "PRANCER", "DONNER", "BLITZEN"],
+    ["Space objects", "COMET", "ASTEROID", "METEOR", "NEBULA"],
+    ["Winter Olympic events", "CURLING", "LUGE", "SKELETON", "BOBSLED"],
+    ["Holiday drinks", "COCOA", "CIDER", "EGGNOG", "PUNCH"] ] },
+  { "id": "g074", "groups": [
+    ["Palindromes", "RADAR", "CIVIC", "NOON", "REFER"],
+    ["Only Roman numeral letters", "MIX", "MILD", "LIVID", "DIM"],
+    ["US coins", "PENNY", "NICKEL", "DIME", "QUARTER"],
+    ["Elements", "COPPER", "ZINC", "TIN", "IRON"] ] },
+  { "id": "g053", "groups": [
+    ["Nintendo systems", "WII", "GAMECUBE", "GAMEBOY", "SWITCH"],
+    ["PlayStation buttons", "CIRCLE", "SQUARE", "TRIANGLE", "CROSS"],
+    ["Shapes", "OVAL", "RHOMBUS", "PENTAGON", "HEXAGON"],
+    ["Arcade classics", "PACMAN", "GALAGA", "FROGGER", "ASTEROIDS"] ] },
+  { "id": "g054", "groups": [
+    ["Types of energy", "KINETIC", "POTENTIAL", "THERMAL", "CHEMICAL"],
+    ["Moon phases", "NEW", "FULL", "CRESCENT", "GIBBOUS"],
+    ["Parts of a flower", "PETAL", "STAMEN", "PISTIL", "SEPAL"],
+    ["Rock cycle words", "IGNEOUS", "SEDIMENTARY", "METAMORPHIC", "MAGMA"] ] },
+  { "id": "g068", "groups": [
+    ["Planets", "MARS", "VENUS", "JUPITER", "URANUS"],
+    ["Retired car brands", "SATURN", "MERCURY", "PONTIAC", "PLYMOUTH"],
+    ["Chess pieces", "KNIGHT", "BISHOP", "ROOK", "PAWN"],
+    ["Playing cards", "ACE", "JACK", "QUEEN", "KING"] ] },
+  { "id": "g058", "groups": [
+    ["Quidditch positions", "SEEKER", "CHASER", "BEATER", "KEEPER"],
+    ["Hogwarts professors", "SNAPE", "LUPIN", "FLITWICK", "SPROUT"],
+    ["Middle-earth places", "MORDOR", "SHIRE", "RIVENDELL", "ROHAN"],
+    ["Famous dragons", "SMAUG", "TOOTHLESS", "MUSHU", "NORBERT"] ] },
+  { "id": "g056", "groups": [
+    ["Synonyms for brave", "FEARLESS", "BOLD", "DARING", "VALIANT"],
+    ["Taylor Swift albums", "FOLKLORE", "EVERMORE", "REPUTATION", "MIDNIGHTS"],
+    ["Shades of red", "CRIMSON", "SCARLET", "MAROON", "BURGUNDY"],
+    ["Disney movies", "ENCANTO", "MOANA", "FROZEN", "COCO"] ] },
+  { "id": "g078", "groups": [
+    ["Singing voices", "SOPRANO", "ALTO", "TENOR", "BARITONE"],
+    ["Fish", "BASS", "PIKE", "CARP", "TROUT"],
     ["On the sheet music", "CLEF", "STAFF", "NOTE", "MEASURE"],
     ["Start with an instrument", "HARPOON", "DRUMSTICK", "BELLHOP", "ORGANIC"] ] },
-  { "id": "g029", "groups": [
-    ["Breads", "PITA", "RYE", "NAAN", "SOURDOUGH"],
-    ["___cake", "PAN", "CUP", "CHEESE", "FRUIT"],
-    ["Sound like numbers", "WON", "TOO", "FOR", "ATE"],
-    ["Hidden body parts", "HANDLE", "CHINA", "EARTH", "SHINY"] ] },
-  { "id": "g030", "groups": [
-    ["Fruits", "APPLE", "PEAR", "PLUM", "LIME"],
-    ["___fish", "GOLD", "STAR", "SWORD", "JELLY"],
-    ["Rhymes with CAKE", "LAKE", "SNAKE", "BAKE", "STEAK"],
-    ["Silent letters", "KNIFE", "WRITE", "GNOME", "LAMB"] ] },
-  { "id": "g001", "groups": [
-    ["Things with keys", "PIANO", "MAP", "LOCK", "KEYBOARD"],
-    ["Pizza toppings", "OLIVE", "ONION", "PEPPER", "SAUSAGE"],
-    ["___ball", "FOOT", "BASKET", "SNOW", "EYE"],
-    ["Hidden trees", "FLASH", "FIRST", "HELMET", "SOAKED"] ] },
-  { "id": "g039", "groups": [
-    ["Moon___", "LIGHT", "WALK", "STONE", "BEAM"],
+  { "id": "g066", "groups": [
+    ["Things with bridges", "GUITAR", "NOSE", "GLASSES", "SONG"],
+    ["Things with necks", "BOTTLE", "GIRAFFE", "SHIRT", "VASE"],
+    ["Things with legs", "TABLE", "CHAIR", "TRIPOD", "PANTS"],
+    ["Things with eyes", "NEEDLE", "POTATO", "HURRICANE", "STORM"] ] },
+  { "id": "g061", "groups": [
+    ["Triangle types", "ISOSCELES", "SCALENE", "EQUILATERAL", "OBTUSE"],
+    ["Statistics words", "MEDIAN", "MODE", "RANGE", "OUTLIER"],
+    ["___ root", "SQUARE", "CUBE", "TOOTH", "HAIR"],
+    ["Not nice", "MEAN", "CRUEL", "HARSH", "UNKIND"] ] },
+  { "id": "g059", "groups": [
+    ["Star Trek captains", "KIRK", "PICARD", "SISKO", "JANEWAY"],
+    ["Robots and androids", "WALLE", "BAYMAX", "DATA", "TERMINATOR"],
+    ["Moons", "TITAN", "EUROPA", "TRITON", "PHOBOS"],
+    ["Sci-fi movies", "AVATAR", "DUNE", "MATRIX", "GRAVITY"] ] },
+  { "id": "g070", "groups": [
+    ["Boxing punches", "JAB", "UPPERCUT", "CROSS", "HOOK"],
+    ["Golf shots", "DRIVE", "CHIP", "PUTT", "SLICE"],
+    ["Fishing gear", "REEL", "BOBBER", "SINKER", "LURE"],
+    ["Tennis words", "SERVE", "VOLLEY", "DEUCE", "LOVE"] ] },
+  { "id": "g073", "groups": [
+    ["Shakespeare plays", "HAMLET", "MACBETH", "OTHELLO", "TEMPEST"],
+    ["Storms", "GALE", "SQUALL", "MONSOON", "BLIZZARD"],
+    ["Captain ___", "HOOK", "AMERICA", "PLANET", "UNDERPANTS"],
+    ["Fire___", "FLY", "WORKS", "PLACE", "TRUCK"] ] },
+  { "id": "g052", "groups": [
+    ["Career tributes", "CATO", "CLOVE", "GLIMMER", "MARVEL"],
+    ["Katniss's circle", "PRIM", "GALE", "RUE", "HAYMITCH"],
+    ["Roman-style Capitol names", "CINNA", "SENECA", "FLAVIUS", "CORIOLANUS"],
+    ["Salads", "CAESAR", "COBB", "GREEK", "WALDORF"] ] },
+  { "id": "g079", "groups": [
+    ["Atmosphere layers", "TROPOSPHERE", "STRATOSPHERE", "MESOSPHERE", "THERMOSPHERE"],
     ["Parts of an atom", "PROTON", "NEUTRON", "ELECTRON", "NUCLEUS"],
     ["Famous scientists", "DARWIN", "EINSTEIN", "GALILEO", "HAWKING"],
     ["Units named for people", "NEWTON", "WATT", "VOLT", "JOULE"] ] },
-  { "id": "g002", "groups": [
+  { "id": "g063", "groups": [
+    ["DC places", "GOTHAM", "METROPOLIS", "KRYPTON", "ATLANTIS"],
+    ["Batman villains", "JOKER", "RIDDLER", "BANE", "SCARECROW"],
+    ["Flightless birds", "PENGUIN", "OSTRICH", "EMU", "KIWI"],
+    ["Pixar movies", "COCO", "LUCA", "ONWARD", "ELEMENTAL"] ] },
+  { "id": "g065", "groups": [
+    ["Actually berries", "BANANA", "TOMATO", "GRAPE", "AVOCADO"],
+    ["Not true berries", "STRAWBERRY", "RASPBERRY", "BLACKBERRY", "MULBERRY"],
+    ["Veggies that are fruits", "CUCUMBER", "PUMPKIN", "ZUCCHINI", "PEPPER"],
+    ["Silent letters", "GNOME", "LAMB", "WRIST", "HONEST"] ] },
+  { "id": "g067", "groups": [
+    ["Shades of blue", "NAVY", "COBALT", "AZURE", "INDIGO"],
     ["Coffee orders", "LATTE", "MOCHA", "ESPRESSO", "MACCHIATO"],
-    ["Shades of blue", "NAVY", "TEAL", "COBALT", "AZURE"],
-    ["Things you can crack", "EGG", "CODE", "JOKE", "KNUCKLE"],
-    ["___fly", "BUTTER", "DRAGON", "FIRE", "HORSE"] ] },
-  { "id": "g003", "groups": [
-    ["Planets", "MARS", "VENUS", "SATURN", "MERCURY"],
-    ["Chess pieces", "KING", "QUEEN", "ROOK", "BISHOP"],
-    ["Car brands", "FORD", "TESLA", "HONDA", "JEEP"],
-    ["Sound like letters", "BEE", "SEA", "EYE", "TEA"] ] },
-  { "id": "g004", "groups": [
-    ["Kitchen tools", "WHISK", "LADLE", "SPATULA", "TONGS"],
-    ["Ways to walk", "STROLL", "MARCH", "STRIDE", "TREK"],
-    ["Poker moves", "FOLD", "RAISE", "CALL", "BLUFF"],
-    ["Things with teeth", "COMB", "SAW", "ZIPPER", "GEAR"] ] },
-  { "id": "g040", "groups": [
-    ["Cheese varieties", "FETA", "PROVOLONE", "MOZZARELLA", "PARMESAN"],
+    ["Ducks", "TEAL", "MALLARD", "EIDER", "PINTAIL"],
+    ["Things you can crack", "EGG", "CODE", "JOKE", "WHIP"] ] },
+  { "id": "g069", "groups": [
+    ["Kitchen tools", "WHISK", "LADLE", "SPATULA", "GRATER"],
+    ["Ways to cook", "SAUTE", "BROIL", "POACH", "BRAISE"],
+    ["Poker moves", "FOLD", "RAISE", "BLUFF", "CHECK"],
+    ["Phone actions", "DIAL", "TEXT", "RING", "CALL"] ] },
+  { "id": "g075", "groups": [
+    ["Famous bears", "POOH", "PADDINGTON", "BALOO", "YOGI"],
+    ["Sun___", "FLOWER", "SCREEN", "BURN", "SET"],
+    ["___ cream", "ICE", "SOUR", "WHIPPED", "SHAVING"],
+    ["Hidden metals", "TINSEL", "IRONY", "LEADER", "GOLDEN"] ] },
+  { "id": "g077", "groups": [
+    ["Fizzy drink names", "POP", "COKE", "TONIC", "SODA"],
+    ["Names for a sub sandwich", "HOAGIE", "GRINDER", "HERO", "SUBMARINE"],
+    ["Butter___", "FLY", "SCOTCH", "CUP", "MILK"],
+    ["___berry", "STRAW", "RASP", "BLACK", "GOOSE"] ] },
+  { "id": "g080", "groups": [
+    ["Cheese counter", "FETA", "PROVOLONE", "MOZZARELLA", "PARMESAN"],
     ["Dr. ___", "SEUSS", "STRANGE", "PEPPER", "WHO"],
-    ["Types of triangles", "SCALENE", "ISOSCELES", "EQUILATERAL", "ACUTE"],
-    ["Slang for money", "BREAD", "DOUGH", "CABBAGE", "CHEDDAR"] ] },
-  { "id": "g005", "groups": [
-    ["Dog breeds", "BOXER", "POODLE", "BEAGLE", "HUSKY"],
-    ["Fish", "BASS", "TROUT", "SALMON", "PIKE"],
-    ["Punches", "JAB", "HOOK", "UPPERCUT", "CROSS"],
-    ["___bed", "FLOWER", "SEA", "RIVER", "SOFA"] ] }
+    ["Famous sidekicks", "WATSON", "ROBIN", "SAM", "DONKEY"],
+    ["Slang for money", "BREAD", "DOUGH", "CABBAGE", "CHEDDAR"] ] }
 ]
 </script>
 
@@ -579,12 +579,13 @@ function start() {
   render();
 }
 
+var shownSolved = [];
 function render() {
   var sv = $("solved");
   sv.innerHTML = "";
   solved.forEach(function (gi) {
     var d = document.createElement("div");
-    d.className = "solved t" + gi;
+    d.className = "solved t" + gi + (shownSolved.indexOf(gi) === -1 ? " pop" : "");
     d.innerHTML = '<div class="name"></div><div class="words"></div>';
     d.querySelector(".name").textContent = P.groups[gi].name.toUpperCase();
     d.querySelector(".words").textContent = P.groups[gi].words.join(", ");
@@ -592,6 +593,7 @@ function render() {
     d.setAttribute("aria-label", "Solved: " + P.groups[gi].name + ": " + P.groups[gi].words.join(", "));
     sv.appendChild(d);
   });
+  shownSolved = solved.slice();
   var grid = $("grid");
   var ae = document.activeElement;
   var focusWord = ae && ae.classList && ae.classList.contains("tile") ? ae.textContent : null;
